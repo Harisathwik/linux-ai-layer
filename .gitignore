@@ -1,0 +1,33 @@
+# Personal: contributor profile from the onboarding questionnaire
+profile.local.md
+
+# Large or machine-specific: models, runner binaries, downloads, raw exam results
+models/
+tools/
+downloads/
+exam1/results/
+*.gguf
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Project-local toolchains
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+target/
+
+# Agent and editor local state
+.claude/settings.local.json
+.claude/worktrees/
+.omp/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

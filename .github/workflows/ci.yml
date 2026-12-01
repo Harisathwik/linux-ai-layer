@@ -1,0 +1,28 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile
+        run: python -I -m py_compile exam1/run_exam.py exam1/score.py
+      - name: Scorer self-test
+        run: python -I exam1/score.py --selftest
+      - name: Frozen files are valid JSON
+        run: python -I -c "import json; [json.load(open(f, encoding='utf-8')) for f in ('exam1/cases.json', 'exam1/tools.json')]"
+      - name: No personal or large files tracked
+        run: |
+          if git ls-files | grep -E '(^|/)profile\.local\.md$|\.gguf$|^exam1/results/|^models/|^tools/|^downloads/'; then
+            echo "personal or large files are tracked"; exit 1
+          fi

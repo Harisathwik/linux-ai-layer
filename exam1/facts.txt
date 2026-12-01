@@ -1,0 +1,45 @@
+OS: Ubuntu 24.04 LTS, kernel 6.6.87
+MEMORY (MB): total 11887, used 618, free 10835, available 11268. Swap: total 3072, used 0.
+DISK /: size 1007G, used 2.7G, available 953G, 1% used.
+PACKAGES INSTALLED: 579. Notable: apache2, bluez, cron, cups, docker.io, openssh-server, rsyslog, snapd, unattended-upgrades.
+
+RUNNING SERVICES:
+  containerd.service            containerd container runtime
+  cron.service                  Regular background program processing daemon
+  cups.service                  CUPS printing service
+  dbus.service                  D-Bus System Message Bus
+  docker.service                Docker Application Container Engine
+  rsyslog.service               System Logging Service
+  snapd.service                 Snap Daemon
+  ssh.service                   OpenBSD Secure Shell server
+  systemd-journald.service      Journal Service
+  systemd-logind.service        User Login Management
+  systemd-resolved.service      Network Name Resolution
+  systemd-timesyncd.service     Network Time Synchronization
+  systemd-udevd.service         Rule-based Manager for Device Events and Files
+  unattended-upgrades.service   Unattended Upgrades Shutdown
+
+INSTALLED BUT NOT RUNNING:
+  apache2.service               The Apache HTTP Server (web server)   inactive, disabled at boot
+  bluetooth.service             Bluetooth service                      inactive, disabled at boot
+
+TOP MEMORY USERS (resident MB):
+  dockerd            87
+  containerd         43
+  snapd              36
+  unattended-upgr    22
+  cupsd              18
+  systemd-journald   15
+  systemd-resolved   12
+  systemd            12
+  sshd                9
+  systemd-logind      8
+
+TIMERS (next run, UTC):
+  systemd-tmpfiles-clean.timer   today 15:19
+  man-db.timer                   today 15:22
+  apt-daily-upgrade.timer        today 15:48
+  apt-daily.timer                today 18:44
+  logrotate.timer                daily at 00:00
+  dpkg-db-backup.timer           daily at 00:00
+  e2scrub_all.timer              tomorrow 03:10
