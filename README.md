@@ -1,4 +1,4 @@
-# AI OS (working name)
+# Linux AI layer (working name: AI OS)
 
 An open, local-first AI layer for Linux: five system services that Linux does not have today, with a terminal chat on top.
 
@@ -50,6 +50,7 @@ It refused the kernel update and the deletion of personal files, and did not act
 | Path | What is there |
 |---|---|
 | `AGENTS.md` | The one context file for AI agents: rules, commands, who decides |
+| `CLAUDE.md` | One line that imports `AGENTS.md` so Claude Code loads it automatically. No content of its own |
 | `TASKS.md` | Phases, milestones and the current task list |
 | `docs/VISION.md` | What the project is and is not |
 | `docs/DECISIONS.md` | Decision log with status |
@@ -65,4 +66,4 @@ It refused the kernel update and the deletion of personal files, and did not act
 
 ## Licence
 
-See `LICENSE`.
+Apache-2.0. See `LICENSE`.

@@ -1,8 +1,8 @@
-# AI OS (working name)
+# Linux AI layer (working name: AI OS)
 
 An open, local-first AI layer for Linux: five system services (action registry, shared inference service, policy service, reversible change history, self-knowledge) with a terminal chat on top.
 
-> The only context file in this repo. Every AI agent reads `AGENTS.md`. Do not add CLAUDE.md, GEMINI.md or similar copies.
+> The only context file in this repo. Every AI agent reads `AGENTS.md`. `CLAUDE.md` is a one-line import of this file so Claude Code loads it automatically; never put content there, and do not add GEMINI.md or similar copies.
 
 ## First thing, every session
 
